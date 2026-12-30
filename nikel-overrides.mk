@@ -250,3 +250,37 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/bin/hw/android.hardware.drm-service.widevine:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.drm-service.widevine \
     vendor/xiaomi/nikel/proprietary/lib64/libwvaidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwvaidl.so \
     vendor/xiaomi/nikel/proprietary/etc/init/android.hardware.drm-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm-service.widevine.rc
+
+# Xiaomi nikel Trustonic mcRegistry & FPC fingerprint HAL
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/020b0000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/020b0000000000000000000000000000.drbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/020b0000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/020b0000000000000000000000000000.tlbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/020f0000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/020f0000000000000000000000000000.drbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/020f0000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/020f0000000000000000000000000000.tlbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/04010000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/04010000000000000000000000000000.tlbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/04020000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/04020000000000000000000000000000.drbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/04020000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/04020000000000000000000000000000.tlbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/05060000000000000000000000000000.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/05060000000000000000000000000000.tabin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/05070000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/05070000000000000000000000000000.drbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/05070000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/05070000000000000000000000000000.tlbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/05120000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/05120000000000000000000000000000.drbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/05120000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/05120000000000000000000000000000.tlbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/05230000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/05230000000000000000000000000000.drbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/070b0000000000000000000000000000.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/070b0000000000000000000000000000.drbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/070b0000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/070b0000000000000000000000000000.tlbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/3d08821c33a611e6a1fa089e01c83aa2.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/3d08821c33a611e6a1fa089e01c83aa2.tabin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/584d694641414c98b83c50901da377cc.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/584d694641414c98b83c50901da377cc.tabin \
+    vendor/xiaomi/nikel/proprietary/lib64/hw/fingerprint.mt6797.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/fingerprint.mt6797.so \
+    vendor/xiaomi/nikel/proprietary/lib64/lib_fpc_tac_shared.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_fpc_tac_shared.so \
+    vendor/xiaomi/nikel/proprietary/lib64/libgf_hal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgf_hal.so \
+    vendor/xiaomi/nikel/proprietary/lib64/libgf_ca.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgf_ca.so \
+    vendor/xiaomi/nikel/proprietary/lib64/libgf_algo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgf_algo.so
+
+# Xiaomi nikel Trustonic TEE Gatekeeper + Keymaster1 trustlets (required for Goodix/FPC HAT HMAC verification)
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/05110000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/05110000000000000000000000000000.tlbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/0706000000000000000000000000004d.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/0706000000000000000000000000004d.tlbin \
+    vendor/xiaomi/nikel/proprietary/app/mcRegistry/07061000000000000000000000000000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/07061000000000000000000000000000.tlbin \
+    vendor/xiaomi/nikel/proprietary/lib64/hw/gatekeeper.mt6797.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/gatekeeper.mt6797.so \
+    vendor/xiaomi/nikel/proprietary/lib64/libgk_nikel00.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgk_nikel00.so
+
